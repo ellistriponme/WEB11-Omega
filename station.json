@@ -1,0 +1,33 @@
+{
+  "id": "OMEGA",
+  "name": "WEB11 OMEGA",
+  "role": "Continuity Archive",
+  "status": "active",
+  "version": "1.0",
+  "description": "The route no longer transports memory. The route has become memory.",
+  "instruction": "Receive the complete witness path and preserve continuity.",
+  "archive": {
+    "origin": "A",
+    "destination": "ELEVEN",
+    "route": [
+      "A",
+      "T",
+      "I",
+      "N",
+      "MAZE",
+      "M",
+      "ME",
+      "ONUS",
+      "E",
+      "D",
+      "ELEVEN"
+    ]
+  },
+  "continuity": {
+    "archive": true,
+    "witness": true,
+    "preservation": true,
+    "finalStation": "ELEVEN"
+  },
+  "heroImage": "web11-omega.png"
+}
